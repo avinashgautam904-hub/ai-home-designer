@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Home Designer - Transform Your Space</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <span>AI Home Designer</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#designer">Designer</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Design Your Dream Home with AI</h1>
+            <p>Upload a photo or describe your space. Our AI generates stunning 3D designs instantly.</p>
+            <div class="hero-buttons">
+                <button class="cta-primary" onclick="scrollToDesigner()">
+                    <i class="fas fa-magic"></i> Start Designing
+                </button>
+                <button class="cta-secondary">Watch Demo</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="ai-animation">
+                <div class="room-preview"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>AI-Powered Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-image"></i>
+                    <h3>Photo Upload</h3>
+                    <p>Upload any room photo and get instant redesigns</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-text-width"></i>
+                    <h3>Text Prompts</h3>
+                    <p>Describe your dream space: "modern kitchen with marble counters"</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-cube"></i>
+                    <h3>3D Visualization</h3>
+                    <p>Interactive 3D models you can walk through</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>Shop Products</h3>
+                    <p>Buy furniture & decor directly from your design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Designer Section -->
+    <section id="designer" class="designer">
+        <div class="container">
+            <h2>Try the AI Designer</h2>
+            <p class="subtitle">Get instant room transformations</p>
+            
+            <div class="designer-tabs">
+                <button class="tab active" data-tab="photo">Photo Upload</button>
+                <button class="tab" data-tab="text">Text Prompt</button>
+            </div>
+
+            <!-- Photo Upload Tab -->
+            <div class="tab-content active" id="photo">
+                <div class="upload-area" onclick="document.getElementById('fileInput').click()">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <p>Click to upload room photo or drag & drop</p>
+                    <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                </div>
+                <div class="ai-results">
+                    <div class="result-grid">
+                        <div class="result-item loading">
+                            <div class="loading-spinner"></div>
+                            <p>AI is generating designs...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Text Prompt Tab -->
+            <div class="tab-content" id="text">
+                <div class="prompt-input">
+                    <textarea placeholder="Describe your dream room... e.g., 'cozy modern living room with wooden floors, white sofa, plants, and warm lighting'"></textarea>
+                    <button class="generate-btn">
+                        <i class="fas fa-sparkles"></i>
+                        Generate Design
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Simple Pricing</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Free</h3>
+                    <div class="price">Free</div>
+                    <ul>
+                        <li>5 designs/month</li>
+                        <li>Basic styles</li>
+                        <li>2K exports</li>
+                    </ul>
+                    <button class="price-btn">Get Started</button>
+                </div>
+                <div class="price-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$19<span>/mo</span></div>
+                    <ul>
+                        <li>Unlimited designs</li>
+                        <li>Premium styles</li>
+                        <li>4K exports</li>
+                        <li>3D walkthroughs</li>
+                    </ul>
+                    <button class="price-btn primary">Start Free Trial</button>
+                </div>
+                <div class="price-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <ul>
+                        <li>Team accounts</li>
+                        <li>API access</li>
+                        <li>White label</li>
+                    </ul>
+                    <button class="price-btn">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-home"></i>
+                        <span>AI Home Designer</span>
+                    </div>
+                    <p>Transforming spaces with artificial intelligence</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">API</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Blog</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Privacy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Home Designer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
